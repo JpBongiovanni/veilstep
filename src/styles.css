@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14171c;
+  --color-ink-deep: #0c0e12;
+  --color-stone: #3c4654;
+  --color-fog: #7f93a8;
+  --color-paper: #e6e1d6;
+  --color-gold: #e0a045;
+  --color-seal: #7dcea0;
+  --color-cut: #e23d3d;
+  --color-violet: #6e5b8a;
+  --font-display: "Cinzel", "Palatino Linotype", serif;
+  --font-sans: "Outfit", "Avenir Next", sans-serif;
+  --radius-plate: 2px;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    background: var(--color-ink-deep);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+  }
+
+  .pixel-view {
+    image-rendering: pixelated;
+    aspect-ratio: 960 / 540;
+    width: min(100cqi, calc(100cqh * 960 / 540));
+    height: auto;
+  }
+
+  .fit-stage {
+    container-type: size;
+    display: grid;
+    min-height: 0;
+    flex: 1;
+    place-items: center;
+  }
+}

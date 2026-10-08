@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Veil Step">
+  <rect width="32" height="32" rx="7" fill="#14171C"/>
+  <circle cx="16" cy="16" r="9" fill="none" stroke="#E0A045" stroke-width="3.2"/>
+  <path d="M12.4 10.2 L17.4 16.1 L13.5 22.6" fill="none" stroke="#7DCEA0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

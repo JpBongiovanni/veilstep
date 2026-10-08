@@ -1,0 +1,26 @@
+{
+  "sprites": {
+    "player": {
+      "sheet": "sprites/player.png",
+      "frame_width": 48,
+      "frame_height": 48,
+      "animations": {
+        "idle": {"row": 0, "frames": 4, "fps": 6, "loop": true},
+        "run": {"row": 1, "frames": 6, "fps": 12, "loop": true},
+        "jump": {"row": 2, "frames": 2, "fps": 8, "loop": false},
+        "fall": {"row": 3, "frames": 2, "fps": 8, "loop": true},
+        "wall": {"row": 4, "frames": 2, "fps": 6, "loop": true},
+        "roll": {"row": 5, "frames": 6, "fps": 20, "loop": false}
+      }
+    }
+  },
+  "audio": {
+    "music.court": {"path": "audio/music/court.ogg", "loop": true, "volume": 0.6}
+  },
+  "backgrounds": {
+    "bg.highland": {"path": "sprites/bg_highland.png"}
+  },
+  "rooms": {
+    "room.test": {"path": "rooms/test.json"}
+  }
+}

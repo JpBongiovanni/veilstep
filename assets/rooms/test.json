@@ -1,0 +1,10 @@
+{
+  "music_id": "music.court",
+  "background_id": "bg.highland",
+  "bounds": [0, 0, 1920, 540],
+  "spawn": [148, 424],
+  "solids": [
+    {"x": 0, "y": 460, "w": 1920, "h": 80},
+    {"x": 1040, "y": 160, "w": 42, "h": 300}
+  ]
+}
